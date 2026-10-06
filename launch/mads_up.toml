@@ -47,7 +47,7 @@ after = "broker"
 relaunch = true
 
 [ego_state]
-command = "mads filter ego_state"
+command = "mads filter ego_state --crypto --key_broker=broker --key_client=broker --keys_dir=../visualization/keys/"
 workdir = ""
 tty = false
 after = "broker"
