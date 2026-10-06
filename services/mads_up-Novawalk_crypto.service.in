@@ -7,7 +7,8 @@ After=network-online.target
 Type=simple
 Restart=always
 RestartSec=5
-
+Environment="HOME=/home/miro"
+Environment="XDG_CONFIG_HOME=/home/miro/.config"
 Environment="CURRENT_CMAKE_DIR=@CURRENT_CMAKE_DIR@"
 
 ExecStart=/bin/bash -c "exec /usr/local/bin/mads up -f \"$${CURRENT_CMAKE_DIR}/launch/mads_up_crypto.toml\" -q --max-restarts 5"
