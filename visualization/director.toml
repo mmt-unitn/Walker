@@ -60,6 +60,14 @@ scale = 1
 relaunch = false
 tty = "false"
 
+[rerunner_htc]
+command = "mads sink rerunner.plugin -n rerunner_htc -s mads.ini"
+workdir = ""
+enabled = false
+scale = 1
+relaunch = false
+tty = "false"
+
 [rerunner_imu]
 command = "mads sink rerunner.plugin -n rerunner_imu -s mads.ini"
 enabled = false
@@ -83,5 +91,5 @@ relaunch = false
 tty = "false"
 
 [rerunner_driver_response]
-command = "mads sink rerunner.plugin -n driver_response -s mads.ini"
+command = "mads sink rerunner.plugin -n driver_response -s mads.ini --room=Novawalk"
 enabled = false

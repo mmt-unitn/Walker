@@ -13,7 +13,7 @@ command = "mads-chat --room=Novawalk"
 workdir = "mads_chat/"
 
 [ego_state_trajectory]
-command = "python3 ego_state_trajectory.py"
+command = "python3 ego_state_trajectory.py --crypto"
 workdir = "interfaces/"
 enabled = true
 scale = 1
@@ -21,7 +21,7 @@ relaunch = false
 tty = "false"
 
 [calculate_torque]
-command = "python3 calculate_torque.py"
+command = "python3 calculate_torque.py --crypto"
 workdir = "interfaces/"
 enabled = true
 scale = 1
@@ -30,6 +30,14 @@ tty = "false"
 
 [rerunner_detectors]
 command = "mads sink rerunner.plugin -n rerunner_detectors -s mads.ini --crypto --keys_dir=keys/ --key_client=gui"
+workdir = ""
+enabled = false
+scale = 1
+relaunch = false
+tty = "false"
+
+[rerunner_htc]
+command = "mads sink rerunner.plugin -n rerunner_htc -s mads.ini --crypto --keys_dir=keys/ --key_client=gui"
 workdir = ""
 enabled = false
 scale = 1
