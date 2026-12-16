@@ -161,77 +161,77 @@ include(FetchContent)
 FetchContent_Declare(
   load_cells_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/load_cells_plugin.git
-  GIT_TAG 5b97f40
+  GIT_TAG 5fc8359
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   driver_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/driver_plugin.git
-  GIT_TAG 68ae8fb
+  GIT_TAG be89445
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   portenta_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/portenta_plugin.git
-  GIT_TAG 9296810
+  GIT_TAG 4fee3e7
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   imu_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/sense-hat_plugin.git
-  GIT_TAG 1737080
+  GIT_TAG f9ce18d
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   forces_calibration_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/forces_calibration_plugin.git
-  GIT_TAG c4e7450
+  GIT_TAG bb96d45
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   ego_state_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/ego_state_plugin.git
-  GIT_TAG 55ddd33
+  GIT_TAG 3889c60
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   FSM
   GIT_REPOSITORY https://github.com/mmt-unitn/FSM.git
-  GIT_TAG 2aacb45
+  GIT_TAG b1a9650
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   unhook_detector_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/UnhookDetector.git
-  GIT_TAG e22013d
+  GIT_TAG 26d487a
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   watchdog_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/watchdog_plugin.git
-  GIT_TAG b731a55
+  GIT_TAG 64e213e
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   common_walker
   GIT_REPOSITORY https://github.com/mmt-unitn/common_walker.git
-  GIT_TAG bf6a546
+  GIT_TAG feda9cd
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   imu_calibration_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/imu_calibration_plugin.git
-  GIT_TAG 5b9ae3d
+  GIT_TAG d83949f
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
@@ -245,14 +245,14 @@ FetchContent_Declare(
 FetchContent_Declare(
   overload_detector_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/overload_detector_plugin.git
-  GIT_TAG 8377e10
+  GIT_TAG 4ee0d7d
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   htc_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/htc_plugin.git
-  GIT_TAG 1644a2c
+  GIT_TAG 3af52ec
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
