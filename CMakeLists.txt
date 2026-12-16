@@ -222,13 +222,6 @@ FetchContent_Declare(
 )
 
 FetchContent_Declare(
-  forces_autocalibration_plugin
-  GIT_REPOSITORY https://github.com/mmt-unitn/forces_autocalibration_plugin.git
-  GIT_TAG HEAD
-  GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
-)
-
-FetchContent_Declare(
   common_walker
   GIT_REPOSITORY https://github.com/mmt-unitn/common_walker.git
   GIT_TAG bf6a546

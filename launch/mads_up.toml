@@ -3,6 +3,7 @@ command = "mads broker -d --room=Novawalk"
 workdir = ""
 tty = false
 relaunch = true
+enabled = true
 
 [driver]
 command = "mads filter driver"
@@ -10,6 +11,7 @@ workdir = ""
 tty = false
 after = "broker"
 relaunch = true
+enabled = true
 
 [loadcells]
 command = "mads source loadcells"
@@ -80,6 +82,7 @@ workdir = ""
 tty = false
 after = "broker"
 relaunch = true
+enabled = true
 
 [htc]
 command = "mads source htc"
@@ -87,6 +90,6 @@ workdir = ""
 tty = false
 after = "broker"
 relaunch = true
-
+#enabled = false
 
 
