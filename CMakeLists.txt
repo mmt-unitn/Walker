@@ -161,7 +161,7 @@ include(FetchContent)
 FetchContent_Declare(
   load_cells_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/load_cells_plugin.git
-  GIT_TAG 5fc8359
+  GIT_TAG 8b94307
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
@@ -189,21 +189,21 @@ FetchContent_Declare(
 FetchContent_Declare(
   forces_calibration_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/forces_calibration_plugin.git
-  GIT_TAG bb96d45
+  GIT_TAG a4f7801
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   ego_state_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/ego_state_plugin.git
-  GIT_TAG 3889c60
+  GIT_TAG a0ff1aa
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
 FetchContent_Declare(
   FSM
   GIT_REPOSITORY https://github.com/mmt-unitn/FSM.git
-  GIT_TAG b1a9650
+  GIT_TAG 234aabd
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
@@ -231,7 +231,7 @@ FetchContent_Declare(
 FetchContent_Declare(
   imu_calibration_plugin
   GIT_REPOSITORY https://github.com/mmt-unitn/imu_calibration_plugin.git
-  GIT_TAG d83949f
+  GIT_TAG c9186e8
   GIT_SHALLOW ${FETCHCONTENT_SHALLOW_CLONE}
 )
 
